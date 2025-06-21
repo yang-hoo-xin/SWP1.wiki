@@ -1,77 +1,140 @@
-Welcome to the SWP1 wiki!
-# SWP1 Backend Wiki
+# OSSWproject_SmartAIChatbot Frontend Wiki
 
-Welcome to the SWP1 Backend Wiki! This wiki contains comprehensive documentation about the project, its architecture, and how to use it.
+Welcome to the OSSWproject_SmartAIChatbot Frontend Wiki! This wiki provides comprehensive documentation for our frontend project, including architecture, components, and development guidelines.
 
 ## Table of Contents
 
-1. [Overview](#overview)
+1. [Project Overview](#project-overview)
 2. [Getting Started](#getting-started)
 3. [Architecture](#architecture)
-4. [API Documentation](#api-documentation)
-5. [Database Schema](#database-schema)
-6. [Development Guide](#development-guide)
-7. [Deployment](#deployment)
-8. [FAQ](#faq)
+4. [Component Library](#component-library)
+5. [State Management](#state-management)
+6. [Styling Guide](#styling-guide)
+7. [API Integration](#api-integration)
+8. [Testing](#testing)
+9. [Deployment](#deployment)
+10. [Performance Optimization](#performance-optimization)
+11. [Troubleshooting](#troubleshooting)
 
-## Overview
+## Project Overview
 
-SWP1 Backend is a Spring Boot application that provides RESTful APIs for [brief description of your project]. This project aims to [describe the main goals of your project].
+OSSWproject_SmartAIChatbot Frontend is a modern web application that provides a user interface for interacting with our AI chatbot. The project is built using [list your main technologies, e.g., React, Vue, Angular] and focuses on delivering a responsive, accessible, and intuitive user experience.
 
 ## Getting Started
 
 ### Prerequisites
 
-- Java 17 or higher
-- Maven 3.6+
-- MySQL 8.0+
-- Redis (optional)
+- Node.js (v16 or higher)
+- npm or yarn
+- Git
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/yang-hoo-xin/SWP1.git
-cd SWP1
+git clone https://github.com/VikaKumaChR/OSSWproject_SmartAIChatbot.git
+cd OSSWproject_SmartAIChatbot
 
 # Install dependencies
-mvn install
+npm install
+# or
+yarn install
 
-# Configure application
-# Edit src/main/resources/application.yml with your database settings
-
-# Run the application
-mvn spring-boot:run
+# Start development server
+npm run dev
+# or
+yarn dev
 ```
 
-The application will be available at `http://localhost:8080`.
+The application will be available at `http://localhost:3000` (or your configured port).
 
 ## Architecture
 
-[Describe your application's architecture here]
+Our frontend follows a [describe your architecture, e.g., component-based, atomic design, etc.] architecture. The main directories include:
 
-## API Documentation
+- `/src/components`: Reusable UI components
+- `/src/pages`: Page components that represent routes
+- `/src/hooks`: Custom React hooks
+- `/src/utils`: Utility functions
+- `/src/api`: API service integration
+- `/src/store`: State management
+- `/src/styles`: Global styles and themes
 
-API documentation is available at `http://localhost:8080/swagger-ui.html` when the application is running.
+[Add a diagram if possible]
 
-## Database Schema
+## Component Library
 
-[Describe your database schema here]
+We use a component-driven development approach. Each component should be:
 
-## Development Guide
+- Self-contained
+- Reusable
+- Well-documented
+- Tested
 
-Please refer to our [CONTRIBUTING.md](https://github.com/yang-hoo-xin/SWP1/blob/master/CONTRIBUTING.md) file for development guidelines.
+See our [[Component Documentation]] for detailed information on each component.
+
+## State Management
+
+We use [your state management solution, e.g., Redux, Context API, MobX] for state management. The store is organized as follows:
+
+- User state
+- Chat state
+- UI state
+- etc.
+
+See [[State Management Guide]] for more details.
+
+## Styling Guide
+
+Our styling approach uses [your styling solution, e.g., CSS Modules, Styled Components, Tailwind CSS]. We follow these principles:
+
+- Mobile-first responsive design
+- Consistent color palette and typography
+- Component-scoped styles to avoid conflicts
+- Accessibility considerations
+
+See our [[Design System]] page for color palettes, typography, and UI components.
+
+## API Integration
+
+Our frontend communicates with the backend through RESTful APIs. The API integration is handled in the `/src/api` directory.
+
+See [[API Documentation]] for endpoint details and integration patterns.
+
+## Testing
+
+We use the following testing tools:
+
+- Jest for unit testing
+- React Testing Library for component testing
+- Cypress for end-to-end testing
+
+See [[Testing Guide]] for more information on writing and running tests.
 
 ## Deployment
 
-[Describe deployment process here]
+Our deployment process uses [your CI/CD solution, e.g., GitHub Actions, CircleCI]. The application is deployed to [your hosting platform, e.g., Vercel, Netlify, AWS].
 
-## FAQ
+See [[Deployment Guide]] for detailed deployment instructions.
 
-[List frequently asked questions here]
+## Performance Optimization
+
+We implement several performance optimization techniques:
+
+- Code splitting
+- Lazy loading
+- Image optimization
+- Memoization
+- Bundle size optimization
+
+See [[Performance Guide]] for best practices.
+
+## Troubleshooting
+
+Common issues and their solutions are documented in our [[Troubleshooting Guide]].
 
 ## Contact
 
-For any questions or support, please contact:
+For questions or support, please contact:
 
 Email: 3266303694@qq.com
